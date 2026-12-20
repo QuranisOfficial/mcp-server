@@ -1,0 +1,122 @@
+{
+    "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+    "name": "is.quran/the-holy-quran",
+    "description": "Read and search the Quran in Arabic and multiple languages with translations, Tafsir and citations.",
+    "title": "The Holy Quran by Quran.is",
+    "version": "1.0.3",
+    "websiteUrl": "https://www.quran.is/about_us#mcp",
+    "icons": [
+        {
+            "src": "https://www.quran.is/favicon-32x32.png",
+            "mimeType": "image/png",
+            "sizes": [
+                "32x32"
+            ]
+        },
+        {
+            "src": "https://www.quran.is/favicon-96x96.png",
+            "mimeType": "image/png",
+            "sizes": [
+                "96x96"
+            ]
+        },
+        {
+            "src": "https://www.quran.is/android-chrome-192x192.png",
+            "mimeType": "image/png",
+            "sizes": [
+                "192x192"
+            ]
+        },
+        {
+            "src": "https://www.quran.is/android-chrome-512x512.png",
+            "mimeType": "image/png",
+            "sizes": [
+                "512x512"
+            ]
+        }
+    ],
+    "remotes": [
+        {
+            "type": "streamable-http",
+            "url": "https://www.quran.is/mcp"
+        }
+    ],
+    "_meta": {
+        "io.modelcontextprotocol.registry/publisher-provided": {
+            "access": {
+                "authentication": "none",
+                "public": true,
+                "readOnly": true
+            },
+            "attribution": "Quran content and source links provided by www.Quran.is.",
+            "categories": [
+                "Education",
+                "Religion",
+                "Reference",
+                "Research",
+                "Multilingual"
+            ],
+            "content": {
+                "arabic": true,
+                "ayahs": 6236,
+                "multilingual": true,
+                "readingOptions": 31,
+                "sourceLinks": true,
+                "surahs": 114,
+                "tafsir": true,
+                "translationLanguages": 29
+            },
+            "disclaimer": "Translations and Tafsir are interpretations of the Quran's meanings. The original Arabic Quran remains the authoritative text.",
+            "documentation": "https://www.quran.is/about_us#mcp",
+            "examplePrompts": [
+                "Read Surah Al-Fatihah in English.",
+                "Show Ayat al-Kursi with its Arabic text and translation.",
+                "Retrieve the last two verses of Surah Al-Baqarah.",
+                "Explain Surah Al-Ikhlas using Tafsir.",
+                "Show Quran 2:255 in French.",
+                "Compare English and Malay translations of a Quran verse."
+            ],
+            "homepage": "https://www.quran.is",
+            "keywords": [
+                "Quran",
+                "Holy Quran",
+                "Koran",
+                "Islam",
+                "Arabic",
+                "Tafsir",
+                "Surah",
+                "Ayah",
+                "Quran translation",
+                "Quran search",
+                "Islamic studies",
+                "Quran.is"
+            ],
+            "longDescription": "The Holy Quran MCP server provides AI assistants with public, read-only access to the original Arabic Quran, multilingual translations, Tafsir, Surah and Ayah retrieval, Ayah ranges, Quranic topics, reference resolution, and structured search. Quran.is offers 31 language and reading options, including 29 translation languages, an alternative English translation, and transliteration. The server provides source links to Quran.is to support accurate citation, Quran reading, research, education and understanding.",
+            "mcp": {
+                "aiCatalog": "https://www.quran.is/.well-known/ai-catalog.json",
+                "llmsTxt": "https://www.quran.is/llms.txt",
+                "serverCard": "https://www.quran.is/mcp/server-card",
+                "supportedProtocolVersions": [
+                    "2025-03-26",
+                    "2025-06-18",
+                    "2025-11-25"
+                ],
+                "toolCount": 9
+            },
+            "privacyPolicy": "https://www.quran.is/privacy",
+            "publisher": "Quran.is",
+            "socialLinks": {
+                "facebook": "https://www.facebook.com/QuranisOfficial",
+                "instagram": "https://www.instagram.com/QuranisOfficial",
+                "odysee": "https://odysee.com/@QuranisOfficial",
+                "rumble": "https://rumble.com/c/QuranisOfficial",
+                "x": "https://x.com/QuranisOfficial",
+                "youtube": "https://www.youtube.com/@QuranisOfficial"
+            }
+        }
+    },
+    "repository": {
+        "url": "https://github.com/QuranisOfficial/mcp-server",
+        "source": "github"
+    }
+}
