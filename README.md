@@ -13,16 +13,24 @@ The Quran.is MCP server enables AI assistants, applications, researchers, develo
 
 ## Server Information
 
+<!-- BEGIN QURAN.IS MANAGED METADATA -->
+
 | Property | Value |
 | --- | --- |
 | Name | The Holy Quran by Quran.is |
 | Registry Identifier | `is.quran/the-holy-quran` |
+| Metadata Version | `1.0.3` |
 | MCP Endpoint | `https://www.quran.is/mcp` |
 | Transport | Streamable HTTP |
+| Supported MCP Protocols | 2025-03-26, 2025-06-18, 2025-11-25 |
+| Available MCP Tools | 9 |
 | Authentication | None |
-| Access | Free |
+| Access | Free, public, read-only |
 | Website | https://www.quran.is |
 | Hosting | Remotely hosted by Quran.is |
+| Registry Metadata | [server.json](server.json) |
+
+<!-- END QURAN.IS MANAGED METADATA -->
 
 ## Features
 
